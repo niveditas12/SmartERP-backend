@@ -16,10 +16,14 @@ dotenv.config();
 const app = express();
 
 app.use(cors({
-  origin: ["http://localhost:5173", "http://localhost:5175"],
+  origin: [
+    "http://localhost:5173",
+    "http://localhost:5174",
+    "https://smarterp-frontend-xxxx.vercel.app",   // apna frontend URL
+    "https://smarterp-admin-xxxx.vercel.app"       // apna admin URL
+  ],
   credentials: true,
 }));
-app.use(express.json());
 
 app.use("/api/employees", employeeRoutes);
 app.use("/api/departments", departmentRoutes);
