@@ -19,8 +19,8 @@ app.use(cors({
   origin: [
     "http://localhost:5173",
     "http://localhost:5174",
-    "https://smarterp-frontend-xxxx.vercel.app",   // apna frontend URL
-    "https://smarterp-admin-xxxx.vercel.app"       // apna admin URL
+    "https://smart-erp-admin-plum.vercel.app",   // <-- ye exact URL daalein
+    "https://<aapka-frontend-url>.vercel.app"
   ],
   credentials: true,
 }));
